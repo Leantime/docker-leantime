@@ -58,6 +58,7 @@ RUN apk add --no-cache \
     tini \
     nginx \
     mysql-client \
+    mariadb-connector-c \
     openssl \
     supervisor \
     freetype \
